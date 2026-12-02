@@ -2,7 +2,6 @@
 
 Adversarial Reinforcement Learning
 
-```
 # How to use
 
 We use `uv` as package manager. Visit [their webpage](https://docs.astral.sh/uv/) to install it.
